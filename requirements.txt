@@ -1,0 +1,14 @@
+Pillow
+opencv-python
+imgaug
+kornia
+matplotlib
+numpy
+requests
+scipy
+scikit-image
+tensorflow
+torch
+torchvision
+tqdm
+PyYAML
