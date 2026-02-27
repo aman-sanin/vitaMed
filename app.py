@@ -174,14 +174,14 @@ if source_file and target_file:
             st.markdown("Original target vs Normalized source representation.")
             col_v1, col_v2 = st.columns(2)
             with col_v1:
-                st.image(tgt_rgb, caption="Target Modality (Ground Truth)", use_column_width=True)
+                st.image(tgt_rgb, caption="Target Modality (Ground Truth)", use_container_width=True)
             with col_v2:
-                st.image(t_src_rgb, caption="AI Normalized Source", use_column_width=True)
+                st.image(t_src_rgb, caption="AI Normalized Source", use_container_width=True)
                 
         with tab3:
             st.markdown("Visual difference highlighting areas of structural mismatch.")
             heatmap_rgb = cv2.cvtColor(heatmap, cv2.COLOR_BGR2RGB)
-            st.image(heatmap_rgb, caption="Low Similarity (Red) vs High Similarity (Blue)", use_column_width=True)
+            st.image(heatmap_rgb, caption="Low Similarity (Red) vs High Similarity (Blue)", use_container_width=True)
             
             
         # Report Download
