@@ -1,14 +1,5 @@
-Pillow
-opencv-python
-imgaug
-kornia
-matplotlib
+streamlit
 numpy
-requests
-scipy
+opencv-python
+streamlit-image-comparison
 scikit-image
-tensorflow
-torch
-torchvision
-tqdm
-PyYAML
